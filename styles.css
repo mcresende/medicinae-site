@@ -185,3 +185,15 @@ nav{gap:20px;font-size:.84rem}
 .news-mini{background:var(--bg-sage);padding:26px 0;text-align:center}
 .news-mini p{margin:0;font-size:.98rem;color:var(--fg-muted)}
 .news-mini a{color:var(--sage-dark);font-weight:700;text-decoration:underline}
+.social{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center}
+.social a{display:inline-flex;align-items:center;gap:8px;color:var(--fg-muted)}
+.social svg{width:20px;height:20px;flex:none}
+.social a:hover{color:var(--sage-dark)}
+.social-line{margin-top:18px;font-size:.92rem;color:var(--fg-muted)}
+.social-line a{text-decoration:underline}
+.card .card-link{margin-top:1em;font-size:.92rem}
+.card .card-link a{color:var(--sage-dark);text-decoration:underline}
+.linkedin-band{padding:8px 0 56px}
+.linkedin-band .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:16px 28px;text-align:center}
+.linkedin-band p{margin:0;max-width:520px;color:var(--fg-muted)}
+.linkedin-band .btn svg{width:18px;height:18px;margin-right:6px;vertical-align:-3px}
